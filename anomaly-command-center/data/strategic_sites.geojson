@@ -1,0 +1,560 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.287,
+     35.844
+    ]
+   },
+   "properties": {
+    "name": "Los Alamos National Laboratory",
+    "kind": "Weapons lab",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.706,
+     37.687
+    ]
+   },
+   "properties": {
+    "name": "Lawrence Livermore National Laboratory",
+    "kind": "Weapons lab",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.54,
+     35.05
+    ]
+   },
+   "properties": {
+    "name": "Sandia National Laboratories",
+    "kind": "Weapons lab",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.567,
+     35.317
+    ]
+   },
+   "properties": {
+    "name": "Pantex Plant",
+    "kind": "Warhead assembly",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.256,
+     35.986
+    ]
+   },
+   "properties": {
+    "name": "Y-12 National Security Complex",
+    "kind": "Uranium processing",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.67,
+     33.25
+    ]
+   },
+   "properties": {
+    "name": "Savannah River Site",
+    "kind": "Tritium / materials",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.49,
+     46.55
+    ]
+   },
+   "properties": {
+    "name": "Hanford Site",
+    "kind": "Legacy plutonium / waste",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.05,
+     37.0
+    ]
+   },
+   "properties": {
+    "name": "Nevada National Security Site",
+    "kind": "Test site",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.56,
+     38.85
+    ]
+   },
+   "properties": {
+    "name": "Kansas City National Security Campus",
+    "kind": "Weapons components",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.79,
+     32.37
+    ]
+   },
+   "properties": {
+    "name": "Waste Isolation Pilot Plant (WIPP)",
+    "kind": "Nuclear waste",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.187,
+     47.505
+    ]
+   },
+   "properties": {
+    "name": "Malmstrom AFB",
+    "kind": "ICBM wing",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.358,
+     48.416
+    ]
+   },
+   "properties": {
+    "name": "Minot AFB",
+    "kind": "ICBM + bomber wing",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.867,
+     41.133
+    ]
+   },
+   "properties": {
+    "name": "F.E. Warren AFB",
+    "kind": "ICBM wing",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.548,
+     38.73
+    ]
+   },
+   "properties": {
+    "name": "Whiteman AFB",
+    "kind": "B-2 bomber base",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.663,
+     32.501
+    ]
+   },
+   "properties": {
+    "name": "Barksdale AFB",
+    "kind": "Bomber base / AFGSC HQ",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.61,
+     35.04
+    ]
+   },
+   "properties": {
+    "name": "Kirtland AFB",
+    "kind": "Nuclear weapons storage",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.55,
+     30.8
+    ]
+   },
+   "properties": {
+    "name": "Naval Submarine Base Kings Bay",
+    "kind": "SSBN base",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.71,
+     47.72
+    ]
+   },
+   "properties": {
+    "name": "Naval Base Kitsap-Bangor",
+    "kind": "SSBN base",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.912,
+     41.118
+    ]
+   },
+   "properties": {
+    "name": "Offutt AFB / STRATCOM",
+    "kind": "Strategic command",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -115.811,
+     37.235
+    ]
+   },
+   "properties": {
+    "name": "Groom Lake (Area 51)",
+    "kind": "Classified test site",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.568,
+     34.733
+    ]
+   },
+   "properties": {
+    "name": "Vandenberg SFB",
+    "kind": "ICBM test / space launch",
+    "country": "USA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.5,
+     54.42
+    ]
+   },
+   "properties": {
+    "name": "Sellafield",
+    "kind": "Reprocessing / plutonium",
+    "country": "UK"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.14,
+     51.37
+    ]
+   },
+   "properties": {
+    "name": "AWE Aldermaston",
+    "kind": "Weapons establishment",
+    "country": "UK"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.82,
+     56.07
+    ]
+   },
+   "properties": {
+    "name": "HMNB Clyde (Faslane)",
+    "kind": "SSBN base",
+    "country": "UK"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.88,
+     49.68
+    ]
+   },
+   "properties": {
+    "name": "La Hague",
+    "kind": "Reprocessing",
+    "country": "France"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.51,
+     48.31
+    ]
+   },
+   "properties": {
+    "name": "\u00cele Longue",
+    "kind": "SSBN base",
+    "country": "France"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.14,
+     31.0
+    ]
+   },
+   "properties": {
+    "name": "Dimona (Shimon Peres Negev Nuclear Research Center)",
+    "kind": "Research reactor",
+    "country": "Israel"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.75,
+     39.8
+    ]
+   },
+   "properties": {
+    "name": "Yongbyon",
+    "kind": "Nuclear complex",
+    "country": "North Korea"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.73,
+     33.72
+    ]
+   },
+   "properties": {
+    "name": "Natanz",
+    "kind": "Enrichment",
+    "country": "Iran"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.99,
+     34.88
+    ]
+   },
+   "properties": {
+    "name": "Fordow",
+    "kind": "Enrichment",
+    "country": "Iran"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.586,
+     47.512
+    ]
+   },
+   "properties": {
+    "name": "Zaporizhzhia NPP",
+    "kind": "Power plant in war zone",
+    "country": "Ukraine"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.099,
+     51.389
+    ]
+   },
+   "properties": {
+    "name": "Chernobyl Exclusion Zone",
+    "kind": "Disaster site",
+    "country": "Ukraine"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.033,
+     37.421
+    ]
+   },
+   "properties": {
+    "name": "Fukushima Daiichi",
+    "kind": "Disaster site",
+    "country": "Japan"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.32,
+     54.93
+    ]
+   },
+   "properties": {
+    "name": "Sarov (Arzamas-16)",
+    "kind": "Weapons lab",
+    "country": "Russia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.73,
+     56.09
+    ]
+   },
+   "properties": {
+    "name": "Snezhinsk (Chelyabinsk-70)",
+    "kind": "Weapons lab",
+    "country": "Russia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.78,
+     73.37
+    ]
+   },
+   "properties": {
+    "name": "Novaya Zemlya",
+    "kind": "Test site",
+    "country": "Russia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.72,
+     41.55
+    ]
+   },
+   "properties": {
+    "name": "Lop Nur",
+    "kind": "Test site",
+    "country": "China"
+   }
+  }
+ ]
+}
