@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anomaly Command Center</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="dot"></span> ANOMALY COMMAND CENTER</div>
+  <div id="ticker" class="ticker"></div>
+  <div class="clock" id="clock"></div>
+</header>
+<main>
+  <aside id="layers">
+    <h2>Layers</h2>
+    <div id="layer-groups"></div>
+    <h2>Feed health</h2>
+    <div id="health"></div>
+  </aside>
+  <div id="map"></div>
+  <aside id="feed">
+    <h2>Live event feed <label class="small"><input type="checkbox" id="sound"> sound</label></h2>
+    <div class="filters">
+      <button data-sev="all" class="on">All</button>
+      <button data-sev="alert">Alert</button>
+      <button data-sev="watch">Watch</button>
+      <button data-sev="near">Near site</button>
+    </div>
+    <ul id="events"></ul>
+  </aside>
+</main>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

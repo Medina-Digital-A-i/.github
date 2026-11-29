@@ -1,0 +1,6 @@
+.env
+.venv/
+data/events.db
+data/cache_*.json
+data/server.log
+__pycache__/
